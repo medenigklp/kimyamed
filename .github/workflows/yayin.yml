@@ -1,0 +1,39 @@
+name: Kimyamed Yayin
+
+# Her ceyrek saatte bir takvime bakar; zamani yaklasan videoyu Instagram'a yukler,
+# tam saatinde yayinlar. Anahtarlar yalniz "Secrets" bolumunde durur.
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yayin
+  cancel-in-progress: false
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - name: Program
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: yayin
+      - name: Takvim
+        uses: actions/checkout@v4
+        with:
+          ref: yayin-plan
+          path: veri
+      - name: Zamani gelenleri yayinla
+        env:
+          VERI: veri
+          ANAHTAR_KIMYAMED: ${{ secrets.ANAHTAR_KIMYAMED }}
+          ANAHTAR_KIMYAMEDSTUDYO: ${{ secrets.ANAHTAR_KIMYAMEDSTUDYO }}
+        run: |
+          git -C veri config user.name "Kimyamed Yayin"
+          git -C veri config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 yayin/yayinla.py

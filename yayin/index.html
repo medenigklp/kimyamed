@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F9571C">
+<meta name="robots" content="noindex">
+<title>Kimyamed Yayın</title>
+<link rel="icon" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+:root{--t:#F9571C;--t2:#FF8A4C;--k:#FFF6F0;--y:#2A211C;--s:#8A7B72;--c:#F1E3DA;--ok:#1E9E62;--okz:#E4F6EC;--h:#C8321F;--hz:#FDE8E4;--b:#fff}
+*{box-sizing:border-box;margin:0}
+body{font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--k);color:var(--y);-webkit-font-smoothing:antialiased;padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+.ust{background:linear-gradient(135deg,var(--t),var(--t2));color:#fff;padding:calc(18px + env(safe-area-inset-top)) 18px 92px}
+.ic{max-width:640px;margin:0 auto}
+.mrk{display:flex;align-items:center;gap:12px}
+.mrk img{width:44px;height:44px;border-radius:50%;background:#fff;padding:2px}
+.mrk b{display:block;font-size:19px;font-weight:700;line-height:1.15}
+.mrk span{font-size:13px;opacity:.9}
+.yen{margin-left:auto;border:0;background:rgba(255,255,255,.2);color:#fff;font:600 13px Poppins,sans-serif;padding:10px 14px;border-radius:99px;min-height:40px}
+.govde{max-width:640px;margin:-74px auto 0;padding:0 14px}
+.kart{background:var(--b);border-radius:22px;box-shadow:0 10px 30px rgba(120,60,20,.10)}
+.sira{display:flex;gap:16px;padding:14px;align-items:stretch}
+.sira img{width:112px;height:150px;object-fit:cover;border-radius:14px;background:var(--c);flex:none}
+.sira .y{display:flex;flex-direction:column;min-width:0;flex:1;padding:4px 2px}
+.et{font-size:12px;font-weight:600;color:var(--t);letter-spacing:.02em}
+.sira h1{font-size:20px;line-height:1.22;font-weight:700;margin:4px 0 2px;overflow-wrap:anywhere}
+.sira p{font-size:14px;color:var(--s)}
+.say{margin-top:auto;font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.say small{display:block;font-size:12px;font-weight:500;color:var(--s);letter-spacing:0}
+.oz{display:flex;gap:10px;margin:12px 0 4px}
+.oz div{flex:1;background:var(--b);border-radius:16px;padding:11px 12px;box-shadow:0 4px 14px rgba(120,60,20,.06)}
+.oz b{display:block;font-size:21px;line-height:1.1;font-variant-numeric:tabular-nums}
+.oz span{font-size:12px;color:var(--s)}
+.uy{background:var(--hz);color:var(--h);border-radius:16px;padding:13px 15px;font-size:14px;line-height:1.5;margin-top:12px}
+h2{font-size:15px;font-weight:700;margin:24px 4px 9px;display:flex;justify-content:space-between;align-items:baseline}
+h2 i{font-style:normal;font-weight:500;font-size:13px;color:var(--s)}
+details{background:var(--b);border-radius:16px;margin-bottom:8px;box-shadow:0 3px 12px rgba(120,60,20,.05);overflow:hidden}
+summary{display:flex;align-items:center;gap:12px;padding:9px 12px;list-style:none;cursor:pointer;min-height:66px}
+summary::-webkit-details-marker{display:none}
+summary time{width:45px;flex:none;font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+summary img{width:38px;height:50px;border-radius:8px;object-fit:cover;background:var(--c);flex:none}
+summary .a{min-width:0;flex:1}
+summary .a b{display:block;font-size:14px;font-weight:600;line-height:1.3}
+summary .a span{font-size:12px;color:var(--s)}
+.d{flex:none;font-size:12px;font-weight:600;padding:5px 10px;border-radius:99px;background:#F5ECE6;color:#7B6A60;white-space:nowrap}
+.d.yayinda{background:var(--okz);color:var(--ok)}
+.d.hazir,.d.hazirlaniyor{background:#FFEBDF;color:#C4420E}
+.d.hata{background:var(--hz);color:var(--h)}
+.ac{padding:2px 14px 15px;font-size:13.5px;line-height:1.6;white-space:pre-line;color:#4C4039;border-top:1px solid var(--c);margin-top:2px;overflow-wrap:anywhere}
+.ac a{display:inline-block;margin:12px 0 6px;color:#fff;background:var(--t);padding:10px 16px;border-radius:99px;text-decoration:none;font-weight:600}
+.bos{text-align:center;color:var(--s);padding:34px 20px;font-size:15px}
+.alt{text-align:center;color:var(--s);font-size:12px;margin-top:26px;line-height:1.6}
+:focus-visible{outline:3px solid #F9571C88;outline-offset:2px}
+@media (prefers-color-scheme:dark){:root{--k:#17110E;--y:#F7EDE7;--s:#AE9D93;--c:#33261F;--b:#221915;--okz:#173626;--ok:#6FDBA3;--hz:#40201A;--h:#FF9C8C}.d{background:#33261F;color:#CDBBB0}.d.hazir,.d.hazirlaniyor{background:#45260F;color:#FFB187}.ac{color:#D9CAC1}}
+</style>
+</head>
+<body>
+<header class="ust"><div class="ic mrk"><img src="logo.png" alt=""><div><b>Kimyamed Yayın</b><span id="alt">Takvim yükleniyor…</span></div><button class="yen" id="yenile">Yenile</button></div></header>
+<main class="govde" id="g"><div class="kart bos">Takvim yükleniyor…</div></main>
+<script>
+const KOK='https://raw.githubusercontent.com/medenigklp/kimyamed/';
+const q=s=>document.querySelector(s), h=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const TZ='Europe/Istanbul', f=(t,o)=>new Intl.DateTimeFormat('tr-TR',{timeZone:TZ,...o}).format(t);
+const saat=t=>f(t,{hour:'2-digit',minute:'2-digit'}), gun=t=>f(t,{day:'numeric',month:'long',weekday:'long'}), anah=t=>f(t,{year:'numeric',month:'2-digit',day:'2-digit'});
+const AD={yayinda:'Yayında',hazir:'Hazır',hazirlaniyor:'Yükleniyor',hata:'Sorun var',iptal:'İptal'};
+let V=[],acik=new Set();
+async function al(ad,yok){try{const r=await fetch(KOK+'yayin-plan/'+ad+'?t='+Date.now(),{cache:'no-store'});return r.ok?await r.json():yok}catch(e){return null}}
+function kalan(ms){if(ms<=0)return 'şimdi';const d=Math.floor(ms/1e3),g=Math.floor(d/86400),s=Math.floor(d%86400/3600),k=Math.floor(d%3600/60),n=d%60;return g?`${g} gün ${s} saat`:s?`${s} sa ${String(k).padStart(2,'0')} dk`:`${k} dk ${String(n).padStart(2,'0')} sn`}
+const res=(x,c)=>x.kucuk?`<img ${c||''} loading="lazy" alt="" src="${KOK}yayin-plan/${h(x.kucuk)}">`:`<img alt="">`;
+function ciz(p,d){
+ V=(p.videolar||[]).map(x=>({...x,t:new Date(x.zaman),d:d[x.id]||{}})).sort((a,b)=>a.t-b.t);
+ const yay=V.filter(x=>x.d.durum==='yayinda'),bek=V.filter(x=>!['yayinda','iptal','hata'].includes(x.d.durum)),hat=V.filter(x=>x.d.durum==='hata'),s=bek[0];
+ q('#alt').textContent=p.mola?'Mola verildi, yayın durdu':s?`Sıradaki: ${anah(s.t)===anah(new Date())?'bugün':f(s.t,{day:'numeric',month:'long'})} ${saat(s.t)}`:'Sırada video yok';
+ let o='';
+ if(s)o+=`<section class="kart sira">${res(s)}<div class="y"><span class="et">Sıradaki · @${h(s.hesap)}</span><h1>${h(s.baslik)}</h1><p>${h(s.konu||'')}</p><div class="say" id="say"></div></div></section>`;
+ else o+=`<section class="kart bos">${V.length?'Takvimdeki videoların hepsi yayınlandı.':'Takvimde henüz video yok.'}</section>`;
+ for(const [ad,b] of Object.entries(d._hesap||{}))o+=`<div class="uy"><b>@${h(ad)} bağlantısında sorun var.</b> Videolar bekliyor, düzelince kaldığı yerden devam eder.</div>`;
+ if(hat.length)o+=`<div class="uy"><b>${hat.length} video yüklenemedi:</b> ${hat.map(x=>h(x.baslik)).join(', ')}</div>`;
+ o+=`<div class="oz"><div><b>${yay.length}</b><span>yayında</span></div><div><b>${bek.length}</b><span>sırada</span></div><div><b>${bek.filter(x=>anah(x.t)===anah(new Date())).length}</b><span>bugün kalan</span></div></div>`;
+ const gr=new Map();for(const x of V){const k=anah(x.t);gr.has(k)||gr.set(k,[]);gr.get(k).push(x)}
+ const bug=anah(new Date()),top=[...gr.values()],gel=top.filter(l=>l.some(x=>x.d.durum!=='yayinda')),gec=top.filter(l=>l.every(x=>x.d.durum==='yayinda')).reverse();
+ for(const l of [...gel,...gec]){const n=l.filter(x=>x.d.durum==='yayinda').length;
+  o+=`<h2>${anah(l[0].t)===bug?'Bugün, ':''}${gun(l[0].t)}<i>${n?`${n} / ${l.length} yayında`:`${l.length} video`}</i></h2>`;
+  for(const x of l){const du=x.d.durum||'';o+=`<details data-id="${h(x.id)}" ${acik.has(x.id)?'open':''}><summary><time>${saat(x.t)}</time>${res(x)}<span class="a"><b>${h(x.baslik)}</b><span>${h(x.konu||'')}</span></span><span class="d ${h(du)}">${AD[du]||'Bekliyor'}</span></summary><div class="ac">${x.d.link?`<a href="${h(x.d.link)}" target="_blank" rel="noopener">Instagram'da aç</a>\n`:''}${x.d.hata&&du!=='yayinda'?`<b>Son sorun:</b> ${h(x.d.hata)}\n\n`:''}${h(x.aciklama||'')}</div></details>`}}
+ o+=`<p class="alt">Son bakış ${saat(new Date())}. Değişiklik için Claude'a yazman yeter.</p>`;
+ q('#g').innerHTML=o;document.querySelectorAll('details').forEach(e=>e.ontoggle=()=>acik[e.open?'add':'delete'](e.dataset.id));tik()}
+function tik(){const e=q('#say'),s=V.find(x=>!['yayinda','iptal','hata'].includes(x.d.durum));if(e&&s)e.innerHTML=`${kalan(s.t-Date.now())}<small>${gun(s.t)}, ${saat(s.t)}</small>`}
+async function yenile(){const [p,d]=await Promise.all([al('plan.json',{videolar:[]}),al('durum.json',{})]);if(p)ciz(p,d||{});else if(!V.length)q('#g').innerHTML='<div class="kart bos">Takvime ulaşılamadı. İnterneti kontrol edip Yenile\'ye dokun.</div>'}
+q('#yenile').onclick=async e=>{e.target.textContent='Bakılıyor…';await yenile();e.target.textContent='Yenile'};
+yenile();setInterval(tik,1000);setInterval(yenile,60000);
+</script>
+</body>
+</html>
